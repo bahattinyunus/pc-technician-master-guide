@@ -4,9 +4,6 @@
 
 # 🛠️ PC Technician Master Guide (TR)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### *Profesyonel Bilgisayar Teknisyeni Uzmanlık ve Teknik Servis Rehberi*
 
 [![Status](https://img.shields.io/badge/Durum-Sürekli%20Güncel-brightgreen)](https://github.com/bahattinyunus/PC-Technician-Master-Guide-TR)
